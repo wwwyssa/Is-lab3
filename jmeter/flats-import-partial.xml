@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flats>
+    <flat>
+        <name>jmeter-partial-demo-first</name><area>54</area><numberOfRooms>2</numberOfRooms>
+        <price>7200000</price><timeToMetroOnFoot>8.5</timeToMetroOnFoot><view>PARK</view>
+        <coordinates><x>15.5</x><y>120</y></coordinates>
+    </flat>
+    <flat>
+        <name>jmeter-partial-demo-bad-number</name><area>abc</area>
+    </flat>
+    <flat>
+        <name>jmeter-partial-demo-bad-house</name><area>54</area><numberOfRooms>2</numberOfRooms>
+        <price>7200000</price><timeToMetroOnFoot>8.5</timeToMetroOnFoot><view>PARK</view>
+        <coordinates><x>16</x><y>121</y></coordinates>
+        <house><name>Invalid house</name><year>0</year><numberOfFloors>5</numberOfFloors></house>
+    </flat>
+    <flat>
+        <name>jmeter-partial-demo-first</name><area>54</area><numberOfRooms>2</numberOfRooms>
+        <price>9000000</price><timeToMetroOnFoot>5</timeToMetroOnFoot><view>PARK</view>
+        <coordinates><x>17</x><y>122</y></coordinates>
+    </flat>
+    <flat>
+        <name>jmeter-partial-demo-last</name><area>60</area><numberOfRooms>3</numberOfRooms>
+        <price>8000000</price><timeToMetroOnFoot>10</timeToMetroOnFoot><view>YARD</view>
+        <coordinates><x>18</x><y>123</y></coordinates>
+    </flat>
+</flats>

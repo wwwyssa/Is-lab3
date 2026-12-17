@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flats>
+    <flat>
+        <name>jmeter-import-demo-1</name>
+        <area>54</area>
+        <price>7200000</price>
+        <timeToMetroOnFoot>8.5</timeToMetroOnFoot>
+        <numberOfRooms>2</numberOfRooms>
+        <view>PARK</view>
+        <coordinates>
+            <x>15.5</x>
+            <y>120</y>
+        </coordinates>
+        <house>
+            <name>Северный</name>
+            <year>2020</year>
+            <numberOfFloors>12</numberOfFloors>
+        </house>
+    </flat>
+    <flat>
+        <name>jmeter-import-demo-2</name>
+        <area>28</area>
+        <price>4100000</price>
+        <timeToMetroOnFoot>12</timeToMetroOnFoot>
+        <numberOfRooms>1</numberOfRooms>
+        <view>YARD</view>
+        <coordinates>
+            <x>20</x>
+            <y>135</y>
+        </coordinates>
+    </flat>
+</flats>

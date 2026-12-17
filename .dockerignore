@@ -1,0 +1,15 @@
+.git
+.gradle
+.gradle-user-home
+.idea
+.env
+.env.*
+.postman
+*.log
+build
+wildfly
+out
+*.iml
+frontend/node_modules
+.npm-tools
+.npm-cache

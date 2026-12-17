@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flats>
+    <!-- Корректная квартира до ошибочной записи. -->
+    <flat>
+        <name>1 верно</name>
+        <area>54</area>
+        <price>7200000</price>
+        <numberOfRooms>2</numberOfRooms>
+        <timeToMetroOnFoot>8.5</timeToMetroOnFoot>
+        <view>PARK</view>
+        <coordinates><x>15.5</x><y>120</y></coordinates>
+        <house>
+            <name>Проверка импорта — дом первой квартиры</name>
+            <year>2020</year>
+            <numberOfFloors>9</numberOfFloors>
+        </house>
+    </flat>
+
+    <!-- Ошибка: год дома должен быть больше нуля.
+         Квартира и её новые координаты должны откатиться вместе. -->
+    <flat>
+        <name>2 неверно</name>
+        <area>55</area>
+        <price>7500000</price>
+        <numberOfRooms>2</numberOfRooms>
+        <timeToMetroOnFoot>9</timeToMetroOnFoot>
+        <view>STREET</view>
+        <coordinates><x>16.5</x><y>121</y></coordinates>
+        <house>
+            <name>Проверка импорта — ошибочный дом</name>
+            <year>0</year>
+            <numberOfFloors>9</numberOfFloors>
+        </house>
+    </flat>
+
+    <!-- Корректная квартира после ошибки: проверяет продолжение импорта. -->
+    <flat>
+        <name>3 верно</name>
+        <area>60</area>
+        <price>8000000</price>
+        <numberOfRooms>3</numberOfRooms>
+        <timeToMetroOnFoot>10</timeToMetroOnFoot>
+        <view>YARD</view>
+        <coordinates><x>18.5</x><y>123</y></coordinates>
+    </flat>
+</flats>
